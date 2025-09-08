@@ -15,7 +15,7 @@ int main()
         cout << "Welcome to your Adress book!\nWhat do you want to do?\n";
         cout << "| List       | Lists all users         |\n| Add        | Adds an user            |\n| Delete     | Deletes an user         |\n| Delete all | Removes all users       |\n| Search     | Search or a user        |\n| Close      | Closes the addgess book |\n";
         getline(cin, userChoice);
-        if(userChoice == "list" || userChoice == "List")
+        if(userChoice == "list" or userChoice == "List")
         {
             if(contacts.empty() == true)
             {
@@ -29,25 +29,25 @@ int main()
                 }
             }
         }
-        else if (userChoice == "add" || userChoice == "Add") {
+        else if (userChoice == "add" or userChoice == "Add") {
             string newUser;
             cout << "Enter the user you want to add: " << endl;
             getline(cin, newUser);
             contacts.push_back(newUser);
             cout << "User Added!" << endl;
         }
-        else if (userChoice == "delete" || userChoice == "Delete") {
+        else if (userChoice == "delete" or userChoice == "Delete") {
             string delUser;
             cout << "Enter the user you want to delete: " << endl;
             getline(cin, delUser);
             contacts.erase(remove(contacts.begin(), contacts.end(), delUser), contacts.end());
             cout << "User deleted!" << endl;
         }
-        else if (userChoice == "delete all" || userChoice == "Delete all") {
+        else if (userChoice == "delete all" or userChoice == "Delete all") {
             contacts.clear();
             cout << "All the users deleted!" << endl;
         }
-        else if (userChoice == "search" || userChoice == "Search") {
+        else if (userChoice == "search" or userChoice == "Search") {
             string searchUser;
             cout << "Enter the user you want to search for: " << endl;
             getline(cin, searchUser);
@@ -60,9 +60,9 @@ int main()
                 cout << "Contact is not found!" << endl;
             }
         }
-        else if (userChoice == "close" || userChoice == "Close")
+        else if (userChoice == "close" or userChoice == "Close")
         {
-            cout << "Closing" << endl;
+            cout << "Closing..." << endl;
             break;
         }
         else
